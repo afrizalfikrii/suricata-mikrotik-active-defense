@@ -1,0 +1,14 @@
+[Unit]
+Description=MikroTik RouterOS Active Defense SOAR Engine
+After=network.target suricata.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/afrizalfikri/suricata-ids-telegram-lab
+ExecStart=/usr/bin/python3 -u /home/afrizalfikri/suricata-ids-telegram-lab/scripts/mikrotik_active_defense.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
