@@ -99,3 +99,5 @@ mikrotik-suricata-soar/
   ![Telegram Alert Quarantine](docs/screenshots/10-telegram-alert-quarantine.png)
 * **Pemulihan Akses via Tombol Unblock IP**
   ![Telegram Unblock Recovery](docs/screenshots/11-telegram-unblock-recovery.png)
+* **Verifikasi Pemulihan Konektivitas di Sisi Penyerang**
+  ![Kali Unblock Recovery](docs/screenshots/12-kali-unblock-recovery.png)
